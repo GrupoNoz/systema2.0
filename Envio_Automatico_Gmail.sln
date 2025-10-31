@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Envio_Automatico_Gmail", "Envio_Automatico_Gmail\Envio_Automatico_Gmail.csproj", "{013E2F7E-EAC5-4CF4-BE27-1ECE321FBB48}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{013E2F7E-EAC5-4CF4-BE27-1ECE321FBB48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{013E2F7E-EAC5-4CF4-BE27-1ECE321FBB48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{013E2F7E-EAC5-4CF4-BE27-1ECE321FBB48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{013E2F7E-EAC5-4CF4-BE27-1ECE321FBB48}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0F46AAD7-2919-429D-81E5-464C2BB6BC61}
+	EndGlobalSection
+EndGlobal
